@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.combee.mute.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SoundSystemMixin",
+    "SoundOptionsScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
