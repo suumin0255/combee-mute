@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "combee-mute",
+  "version": "${version}",
+  "name": "Combee Sound Reducer",
+  "description": "Adds an in-game volume slider for Combee (and Vespiquen) in Sound Options.",
+  "authors": ["Custom"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.combee.mute.CombeeMuteClient"
+    ]
+  },
+  "mixins": [
+    "combee-mute.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
